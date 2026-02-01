@@ -1,0 +1,185 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের ভালোবাসার গল্প ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #ff4d94;
+            --deep-pink: #d63384;
+            --glass-bg: rgba(255, 255, 255, 0.25);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            font-family: 'Hind Siliguri', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* প্রথম ইন্টারফেস (Main Card) */
+        #main-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 30px;
+            padding: 40px;
+            text-align: center;
+            width: 85%;
+            max-width: 400px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            transition: all 0.8s ease;
+        }
+
+        .img-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            border: 5px solid white;
+            overflow: hidden;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* দ্বিতীয় ইন্টারফেস (Story Page) - শুরুতে লুকানো থাকবে */
+        #story-page {
+            display: none;
+            background: white;
+            width: 90%;
+            max-width: 600px;
+            padding: 50px 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            animation: slideUp 1s ease forwards;
+        }
+
+        /* এনিমেশন */
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(100px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { color: white; font-size: 2rem; margin-bottom: 15px; }
+        h2 { color: var(--deep-pink); margin-top: 0; }
+        
+        p { color: #fff; font-size: 1.1rem; line-height: 1.7; }
+        .story-text { color: #444; text-align: justify; }
+
+        .btn {
+            background: #fff;
+            color: var(--primary-pink);
+            border: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover { transform: scale(1.05); background: var(--primary-pink); color: white; }
+
+        .back-btn {
+            background: #f0f0f0;
+            color: #777;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+            display: inline-block;
+            margin-top: 30px;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            color: rgba(255, 77, 148, 0.6);
+            animation: float 4s infinite linear;
+            z-index: -1;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-card">
+        <div class="img-container">
+            <img src="https://i.ibb.co.com/YFqKNrd3/IMG-20260201-225418-904.jpg" alt="প্রিয়তমা">
+        </div>
+        <h1>আমাদের প্রথম দেখা! ❤️</h1>
+        <p>আজকের এই দিনটি আমার জন্য সবচেয়ে স্পেশাল কারণ এই দিনে আমাদের প্রথম দেখা হয়েছিল।</p>
+        <button class="btn" onclick="showStory()">আমাদের গল্প ! ✨</button>
+    </div>
+
+    <div id="story-page">
+        <h2>আমাদের ভালোবাসার গল্প 📖</h2>
+        <div class="story-text">
+            <p style="color: #555;">প্রিয় [তিফা],</p>
+            <p style="color: #555;">
+                আমাদের গল্পের শুরুটা হয়তো খুব সাধারণ ছিল, কিন্তু আজ তা আমার জীবনের সবচেয়ে দামী অংশ। তোমার সাথে কাটানো প্রতিটি মুহূর্ত, ছোট ছোট খুনসুটি আর অনেক না বলা কথাগুলো আজ স্মৃতির পাতায় উজ্জ্বল হয়ে আছে। 
+                <br><br>
+                প্রথম যখন তোমাকে দেখেছিলাম, তখনই বুঝেছিলাম তুমি অন্য সবার থেকে আলাদা। তোমার হাসিটা আমার অন্ধকার জীবনেও আলো নিয়ে আসে। তোমার চোখের দিকে তাকিয়ে অনন্ত জীবন  কাটিয়ে দিতে চাই। আমাদের এই পথচলায় আমরা অনেক চড়াই-উতরাই পার করেছি, কিন্তু তুমি কখনোই আমার হাতটা ছেড়ে দাওনি। 
+                <br><br>
+                এই লেখাটি মূলত তোমার - আমার স্মৃতি গুলো পুনরায় দেখা। তুমি শুধু আমার প্রেমিকা নও, তুমি আমার সবচেয়ে ভালো বন্ধু। আজকের এই বিশেষ দিনে আমি কথা দিচ্ছি, জীবনের শেষ মুহূর্ত পর্যন্ত আমি তোমার হাত এভাবেই শক্ত করে ধরে রাখব। 
+                <br><br>
+                তুমি হাসলে আমার পুরো পৃথিবী হাসে। সবসময় এমন প্রাণবন্ত থেকো। অনেক অনেক ভালোবাসি তোমাকে! ❤️
+            </p>
+        </div>
+        <div class="back-btn" onclick="showHome()">← ফিরে যান</div>
+    </div>
+
+    <script>
+        // পেজ পরিবর্তন করার ফাংশন
+        function showStory() {
+            document.getElementById('main-card').style.display = 'none';
+            document.getElementById('story-page').style.display = 'block';
+        }
+
+        function showHome() {
+            document.getElementById('story-page').style.display = 'none';
+            document.getElementById('main-card').style.display = 'block';
+        }
+
+        // হার্ট অ্যানিমেশন তৈরি
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 4000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
